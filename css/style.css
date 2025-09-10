@@ -1,0 +1,401 @@
+body {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus {
+    color: inherit;
+    background-color: transparent !important;
+    text-decoration: none;
+}
+
+.navbar .nav-link {
+    position: relative;
+    color: #191A23;
+    text-decoration: none;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #191A23;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #191A23;
+}
+
+.navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.my_nav_ul {
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+}
+
+.my_nav_li {
+    color: #191A23;
+}
+
+.my_nav_btn {
+    padding: 15px 40px;
+    margin: auto;
+    background-color: transparent;
+    color: #191A23;
+    border: 1.8px solid #191A23;
+    border-radius: 15px;
+    font-weight: 400;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.my_nav_btn:hover,
+.my_nav_btn:focus {
+    background-color: #191A23;
+    color: white;
+    border: 1.8px solid #191A23;
+    border-radius: 25px;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #191A23;
+    margin-bottom: 30px;
+}
+
+.my_hero_btn {
+    padding: 15px 40px;
+    margin: auto;
+    background-color: #191A23;
+    color: white;
+    border: 1.8px solid #191A23;
+    border-radius: 15px;
+    font-weight: 400;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.my_hero_btn:hover {
+    background-color: white;
+    color: #191A23;
+    border: 1.8px solid #191A23;
+    border-radius: 25px;
+    transform: translateY(-2px);
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   Service Cards
+========================= */
+.service-card,
+#card_2,
+#card_3,
+#card_4,
+#card_5,
+#card_6 {
+    border-radius: 20px;
+    padding: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 1.8px solid #191A23;
+    border-bottom: 5px solid #191A23;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card {
+    background-color: #f8f9fa;
+}
+
+#card_2 {
+    background-color: #b7ff59;
+}
+
+#card_3 {
+    background-color: #191A23;
+}
+
+#card_4 {
+    background-color: #f8f9fa;
+}
+
+#card_5 {
+    background-color: #b7ff59;
+}
+
+#card_6 {
+    background-color: #191A23;
+}
+
+.service-card:hover,
+#card_2:hover,
+#card_3:hover,
+#card_4:hover,
+#card_5:hover,
+#card_6:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.35);
+}
+
+.service-card h5,
+.secondH,
+.thirdH,
+.fourthH,
+.fifthH,
+.sixthH {
+    display: inline-block;
+    padding: 5px 5px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.service-card h5,
+.fourthH {
+    background: #b7ff59;
+}
+
+.secondH,
+.thirdH,
+.fifthH {
+    background: white;
+}
+
+.sixthH {
+    background: #b7ff59;
+}
+
+.service-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.h5 {
+    font-size: 20px;
+}
+
+.service-content img {
+    max-width: 150px;
+}
+
+/* =========================
+   Cards Hover Effects
+========================= */
+.service-card,
+#card_2,
+#card_3,
+#card_4,
+#card_5,
+#card_6 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.service-card:hover,
+#card_2:hover,
+#card_3:hover,
+#card_4:hover,
+#card_5:hover,
+#card_6:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+    border-color: #b7ff59;
+}
+
+/* =========================
+   Learn More Link
+========================= */
+.learn-more {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.learn-more i {
+    margin-left: 6px;
+    font-size: 1.2rem;
+}
+
+.learn-more::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0%;
+    height: 2px;
+    background: #b7ff59;
+    transition: width 0.3s ease;
+}
+
+.learn-more:hover {
+    color: #191A23;
+}
+
+.learn-more:hover::after {
+    width: 100%;
+}
+
+/* CTA Section */
+.cta-section {
+    background: #f5f5f5;
+    border-radius: 16px;
+    padding: 50px;
+    margin: 50px auto;
+    transition: all 0.3s ease;
+}
+
+.cta-section:hover {
+    box-shadow: 0 8px 25px #191A23;
+    transform: translateY(-5px);
+    border: 1.8px solid #191A23;
+}
+
+/* Title + Text */
+.cta-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.cta-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Button */
+.cta-btn {
+    background: #0e0e15;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cta-btn:hover {
+    background: #191A23;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Image */
+.cta-img {
+    max-width: 250px;
+    transition: all 0.4s ease;
+}
+
+.cta-img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* ================== CASE STUDIES ================== */
+
+/* Outer Black Box */
+.case-studies-box {
+    background-color: #0f1117;
+    /* dark background */
+    border-radius: 25px;
+    padding: 40px 30px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    max-width: 1300px;
+    /* center limit */
+    margin: 0 auto;
+    /* center on page */
+    gap: 2rem;
+    /* spacing between cards */
+}
+
+/* Inner Text */
+.case-studies-box p {
+    font-size: 15px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Cards */
+.case-card {
+    flex: 1;
+    padding: 1.5rem;
+}
+
+.case-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Links */
+.case-studies-box a,
+.learn-more {
+    color: #b9ff66;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.case-studies-box a:hover,
+.learn-more:hover {
+    color: #fff;
+    /* hover par white */
+    text-decoration: underline;
+}
+
+/* Divider Line */
+.divider {
+    width: 1px;
+    background: #b7ff59;
+    /* neon green divider */
+    opacity: 0.6;
+    /* halka transparent look */
+}
